@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Primary -->
+    <color name="primaryColor">#0039CB</color>          <!-- Electric Blue -->
+    <color name="primaryDarkColor">#0039CB</color>
+    <color name="secondaryColor">#4FC3F7</color>
+    <color name="accentColor">#82B1FF</color>
+
+    <!-- Basics -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+    <!-- Backgrounds -->
+    <color name="backgroundLight">#FAFAFA</color>
+    <color name="backgroundDark">#121212</color>
+    <color name="surfaceColor">#FFFFFF</color>
+
+    <!-- Text -->
+    <color name="textPrimary">#1A1A1A</color>
+    <color name="textSecondary">#606060</color>
+    <color name="textOnPrimary">#FFFFFF</color>
+
+    <!-- Navigation -->
+    <color name="bottom_nav_item_active">#2979FF</color>
+    <color name="bottom_nav_item_inactive">#606060</color>
+
+    <!-- FAB -->
+    <color name="fabColor">#2979FF</color>
+
+    <!-- Map Polyline -->
+    <color name="polylineColor">#2979FF</color>
+</resources>
